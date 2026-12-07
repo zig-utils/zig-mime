@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.1.2 - 2026-12-07
+
+- ci(release): pin pantry-pm/pantry release action (8043dfd)
+
 ## v0.1.1 - 2026-11-24
 
 - chore: prepare the 0.1.1 release (9d14592)
