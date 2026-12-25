@@ -126,7 +126,7 @@ Memory is fixed: the walker struct is about 16 KiB, plus the scratch buffer you 
 
 ## Development
 
-Zig `0.17.0-dev.1857+3c46da14d` (`pantry install` provides it from deps.yaml).
+Zig `0.17.1` (`pantry install` provides it from deps.yaml).
 
 ```sh
 zig build test

@@ -11,8 +11,12 @@ pub const headers = @import("headers.zig");
 pub const scan = @import("scan.zig");
 pub const decode = @import("decode.zig");
 pub const text = @import("text.zig");
+pub const multipart = @import("multipart.zig");
 
 pub const Walker = walker.Walker;
+pub const FormData = multipart.FormData;
+pub const FormField = multipart.Field;
+pub const parseFormData = multipart.parseFormData;
 pub const Sink = walker.Sink;
 pub const Event = walker.Event;
 pub const Part = walker.Part;
@@ -32,7 +36,7 @@ pub const decodeWords = text.decodeWords;
 pub const decodeParam = text.decodeParam;
 pub const Transcript = @import("transcript.zig").Transcript;
 
-pub const version = std.SemanticVersion{ .major = 0, .minor = 1, .patch = 1 };
+pub const version = std.SemanticVersion{ .major = 0, .minor = 1, .patch = 3 };
 
 test {
     std.testing.refAllDecls(@This());
